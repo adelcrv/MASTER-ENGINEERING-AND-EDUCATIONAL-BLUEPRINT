@@ -1,0 +1,6 @@
+{
+  "name": "AI-First Android Development Academy — Master Blueprint v1.0",
+  "description": "Interactive engineering and educational blueprint portal for the AI-First Android Development Academy, designed for team distribution and AI coding agent handoff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
